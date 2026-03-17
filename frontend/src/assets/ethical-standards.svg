@@ -1,0 +1,26 @@
+<svg width="900" height="600" viewBox="0 0 900 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ethics-bg" x1="80" y1="62" x2="804" y2="524" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4EDF3"/>
+      <stop offset="1" stop-color="#CAD8E4"/>
+    </linearGradient>
+    <linearGradient id="ethics-panel" x1="194" y1="138" x2="676" y2="466" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBFD"/>
+      <stop offset="1" stop-color="#EEF4F8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" rx="24" fill="#D6E1EA"/>
+  <rect x="52" y="56" width="796" height="488" rx="28" fill="url(#ethics-bg)"/>
+  <rect x="166" y="116" width="568" height="368" rx="28" fill="url(#ethics-panel)" stroke="#B9CAD7" stroke-width="2"/>
+  <circle cx="450" cy="226" r="84" fill="#233042"/>
+  <path d="M450 176L509 202V238C509 281 474 317 450 332C426 317 391 281 391 238V202L450 176Z" fill="#F28C48"/>
+  <path d="M425 239L444 258L478 221" stroke="#FFF8F2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="244" y="356" width="136" height="18" rx="9" fill="#233042"/>
+  <rect x="244" y="388" width="188" height="12" rx="6" fill="#7A8A9B"/>
+  <rect x="468" y="356" width="186" height="18" rx="9" fill="#233042"/>
+  <rect x="468" y="388" width="150" height="12" rx="6" fill="#7A8A9B"/>
+  <path d="M222 196C222 171.699 241.699 152 266 152H294V240H266C241.699 240 222 220.301 222 196Z" fill="#F3B98B" fill-opacity="0.7"/>
+  <path d="M678 196C678 171.699 658.301 152 634 152H606V240H634C658.301 240 678 220.301 678 196Z" fill="#F3B98B" fill-opacity="0.7"/>
+  <circle cx="266" cy="196" r="18" fill="#F28C48"/>
+  <circle cx="634" cy="196" r="18" fill="#F28C48"/>
+</svg>

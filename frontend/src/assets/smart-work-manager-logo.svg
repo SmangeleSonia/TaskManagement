@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="swm-a" x1="18" y1="18" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD28B"/>
+      <stop offset="0.48" stop-color="#F28C48"/>
+      <stop offset="1" stop-color="#C95716"/>
+    </linearGradient>
+    <linearGradient id="swm-b" x1="30" y1="26" x2="98" y2="102" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#192435"/>
+      <stop offset="1" stop-color="#0F1726"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#swm-b)"/>
+  <rect x="18" y="18" width="92" height="92" rx="24" fill="url(#swm-a)" fill-opacity="0.16" stroke="#F6B372" stroke-opacity="0.45"/>
+  <path d="M34 78C34 69.1634 41.1634 62 50 62H56C64.8366 62 72 54.8366 72 46C72 37.1634 79.1634 30 88 30H94" stroke="url(#swm-a)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M34 94H62C70.8366 94 78 86.8366 78 78V58C78 49.1634 85.1634 42 94 42" stroke="#F9F3EA" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="94" cy="42" r="8" fill="#F9F3EA"/>
+  <circle cx="34" cy="94" r="8" fill="url(#swm-a)"/>
+</svg>
